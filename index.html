@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HearMe</title>
+
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+  }
+
+  body {
+    background: linear-gradient(135deg, #eef5ff, #f4ecff);
+    color: #333;
+  }
+
+  .container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 60px 20px;
+    text-align: center;
+  }
+
+  .logo {
+    width: 110px;
+    margin-bottom: 20px;
+  }
+
+  h1 {
+    font-size: 42px;
+    font-weight: 700;
+    background: linear-gradient(90deg, #6EC1E4, #9B6BFF);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .subtitle {
+    margin-top: 10px;
+    font-size: 18px;
+    color: #555;
+  }
+
+  .btn {
+    margin-top: 30px;
+    display: inline-block;
+    padding: 14px 32px;
+    border-radius: 30px;
+    background: linear-gradient(90deg, #6EC1E4, #9B6BFF);
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+  }
+
+  .btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  }
+
+  .small-text {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #777;
+  }
+
+  .section {
+    margin-top: 100px;
+  }
+
+  .section h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+  }
+
+  .section p {
+    color: #666;
+  }
+
+  .cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+  }
+
+  .card {
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    width: 230px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    transition: 0.3s;
+  }
+
+  .card:hover {
+    transform: translateY(-5px);
+  }
+
+  .steps .card {
+    width: 200px;
+  }
+
+  footer {
+    margin-top: 100px;
+    padding: 30px;
+    font-size: 14px;
+    color: #888;
+  }
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <img src="logo.png" class="logo">
+
+  <h1>HearMe</h1>
+  <p class="subtitle">Because everyone deserves to be heard</p>
+
+  <a href="YOUR_GOOGLE_FORM_LINK" class="btn">Book a Session</a>
+
+  <p class="small-text">100% safe. No judgment. Just listening.</p>
+
+  <!-- WHAT IS HEARME -->
+  <div class="section">
+    <h2>What is HearMe?</h2>
+    <p>A safe space to talk freely without judgment.</p>
+
+    <div class="cards">
+      <div class="card">Anonymous conversations</div>
+      <div class="card">Empathetic listeners</div>
+      <div class="card">100% confidential</div>
+    </div>
+  </div>
+
+  <!-- HOW IT WORKS -->
+  <div class="section">
+    <h2>How It Works</h2>
+
+    <div class="cards steps">
+      <div class="card">1. Book a session</div>
+      <div class="card">2. Choose your time</div>
+      <div class="card">3. Talk freely</div>
+    </div>
+  </div>
+
+  <footer>
+    HearMe © 2026 • A safe space to be heard
+  </footer>
+
+</div>
+
+</body>
+</html>
